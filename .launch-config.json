@@ -1,0 +1,8 @@
+{
+  "webLaunchSwitch": "on",
+  "updatedAt": "2026-03-02T10:44:01.784Z",
+  "notes": {
+    "off": "Web local uniquement (localhost, pas de reseau)",
+    "on": "Web local + reseau LAN avec QR code"
+  }
+}

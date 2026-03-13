@@ -4,15 +4,29 @@
   "main": "index.js",
   "scripts": {
     "start": "expo start",
+    "start:clear": "expo start -c",
+    "start:qr": "expo start --lan",
+    "launch": "node scripts/launch-app.js",
+    "switch:on": "node scripts/launch-switch.js on",
+    "switch:off": "node scripts/launch-switch.js off",
+    "switch:status": "node scripts/launch-switch.js status",
     "android": "expo start --android",
     "ios": "expo start --ios",
+    "ios:qr": "expo start --lan",
     "web": "expo start --web"
   },
   "dependencies": {
+    "@react-native-community/slider": "5.0.1",
+    "@react-navigation/bottom-tabs": "^7.14.0",
+    "@react-navigation/native": "^7.1.28",
     "expo": "~54.0.33",
     "expo-status-bar": "~3.0.9",
     "react": "19.1.0",
-    "react-native": "0.81.5"
+    "react-dom": "19.1.0",
+    "react-native": "0.81.5",
+    "react-native-safe-area-context": "~5.6.0",
+    "react-native-screens": "~4.16.0",
+    "react-native-web": "^0.21.0"
   },
   "private": true
 }
